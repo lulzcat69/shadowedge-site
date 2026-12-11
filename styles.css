@@ -40,6 +40,8 @@ svg { display: block; }
   -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 .display--hero { font-size: clamp(46px, 6.4vw, 96px); }
+.br-wide { display: none; }
+@media (min-width: 641px) { .br-wide { display: inline; } }
 .display--lg { font-size: clamp(40px, 5vw, 68px); }
 .hl {
   background: linear-gradient(180deg, #8ff7fc 0%, var(--accent) 50%, var(--brand) 100%);
