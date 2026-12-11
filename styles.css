@@ -269,11 +269,6 @@ svg { display: block; }
 .faq details[open] summary::after { transform: rotate(-135deg); margin-top: -2px; }
 .faq details p { padding: 0 44px 26px 0; font-size: 16.5px; }
 
-/* final call to action */
-.cta { position: relative; overflow: hidden; padding: 150px 0; text-align: center; background: linear-gradient(180deg, var(--bg), #06101f); }
-.cta__glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(800px 380px at 50% 55%, rgba(8, 148, 210, .3), transparent 70%); }
-.cta__inner { position: relative; max-width: 940px; }
-.cta__lead { max-width: 620px; margin: 28px auto 40px; font-size: 19px; }
 
 /* footer */
 .footer { padding: 56px 0 44px; background: #03070d; border-top: 1px solid rgba(20, 48, 82, .4); }
@@ -287,7 +282,7 @@ svg { display: block; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1024px) {
-  .section, .cta { padding: 120px 0; }
+  .section { padding: 120px 0; }
   .features { grid-template-columns: 1fr; max-width: 640px; }
   .feature { display: grid; grid-template-columns: auto 1fr; column-gap: 24px; padding: 32px 30px; }
   .feature .icon { grid-row: span 2; margin-bottom: 0; }
@@ -326,7 +321,7 @@ svg { display: block; }
   .hero__lead { font-size: 17px; margin: 22px auto 32px; }
   .btn-row { flex-direction: column; }
   .btn-row .btn { width: 100%; }
-  .section, .cta { padding: 88px 0; }
+  .section { padding: 88px 0; }
   .section__head { margin-bottom: 40px; }
   .product { margin-top: 56px; }
   .product__window { border-radius: 14px; }
