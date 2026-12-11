@@ -183,6 +183,9 @@ svg { display: block; }
 .studio__title { max-width: 900px; margin: 0 auto; }
 .studio__lead { max-width: 680px; margin: 26px auto 0; font-size: 18px; }
 
+.studio__pitch { max-width: 760px; margin: -16px auto 56px; text-align: center; }
+.studio__pitch-title { font-size: clamp(28px, 3.2vw, 44px); line-height: 1; }
+.studio__pitch-text { margin-top: 18px; font-size: 17px; color: var(--muted); }
 .studio-preview { max-width: 1080px; margin: 0 auto; text-align: center; }
 .studio-preview .sp { text-align: left; }
 .sp {
@@ -244,13 +247,6 @@ svg { display: block; }
 .step h3 { font-size: 22px; margin-bottom: 12px; }
 .step p { font-size: 16.5px; max-width: 330px; }
 
-/* control */
-.control { display: grid; grid-template-columns: 1.1fr .9fr; gap: 80px; align-items: center; }
-.control__lead { margin-top: 28px; font-size: 19px; max-width: 540px; }
-.points { list-style: none; padding: 0; }
-.points li { display: flex; align-items: center; gap: 20px; padding: 24px 0; border-bottom: 1px solid rgba(20, 48, 82, .55); font-size: 19px; font-weight: 600; color: var(--ink); }
-.points li:first-child { padding-top: 0; }
-.control__note { margin-top: 22px; font-size: 14px; color: var(--faint); }
 
 /* faq */
 .faq__head { margin-bottom: 48px; }
@@ -285,7 +281,6 @@ svg { display: block; }
   .feature { display: grid; grid-template-columns: auto 1fr; column-gap: 24px; padding: 32px 30px; }
   .feature .icon { grid-row: span 2; margin-bottom: 0; }
   .systems { grid-template-columns: 1fr; }
-  .control { grid-template-columns: 1fr; gap: 48px; }
   .product__stage { height: 420px; }
   .studio__features { grid-template-columns: 1fr; gap: 28px; max-width: 640px; margin-left: auto; margin-right: auto; }
   .sp__row { grid-template-columns: 24px 2.4fr 1.1fr .8fr .8fr .8fr 16px; }
@@ -332,7 +327,6 @@ svg { display: block; }
   .specs div { flex-direction: column; gap: 4px; }
   .specs dd { text-align: left; }
   .system .btn { width: 100%; }
-  .points li { font-size: 17px; gap: 16px; padding: 20px 0; }
   .faq summary { font-size: 17px; padding: 22px 40px 22px 0; }
   .tag--soon { font-size: 11px; padding: 8px 12px; }
   .studio__lead { font-size: 16.5px; }
