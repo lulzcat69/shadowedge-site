@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=18">
+  <link rel="stylesheet" href="styles.css?v=19">
 </head>
 <body>
 
@@ -209,13 +209,8 @@
     <div class="wrap">
       <div class="section__head section__head--center">
         <span class="tag tag--soon">Coming soon &mdash; In development</span>
-        <h2 class="display display--lg studio__title">Introducing ShadowEdge Configuration Studio</h2>
-        <p class="studio__lead">Explore ShadowEdge configurations against supported prop-firm providers and account types. Compare simulated trading outcomes, understand the trade-offs and prepare compatible NinjaTrader&nbsp;8 configurations.</p>
-      </div>
-
-      <div class="studio__pitch">
-        <h3 class="display studio__pitch-title">Find your configuration.<br class="br-wide"> <span class="hl">Without the guesswork.</span></h3>
-        <p class="studio__pitch-text">Compare compatible configurations and simulated evaluation and funded-stage outcomes in one place. No need to manually trial countless settings combinations to understand how different configurations may perform against your account requirements.</p>
+        <h2 class="display display--lg studio__title">Find the right configuration for your account.</h2>
+        <p class="studio__lead">Choose your prop-firm provider, account programme and size. Explore compatible ShadowEdge profiles and compare simulated evaluation, funded-stage and payout outcomes&mdash;without manually working through countless settings combinations.</p>
       </div>
 
       <figure class="studio-preview">
@@ -254,20 +249,23 @@
         <figcaption class="product__caption">Configuration Studio preview</figcaption>
       </figure>
 
-      <div class="studio__features">
-        <div class="studio__feature">
-          <span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>
-          <div><h3>Explore configurations</h3><p>Select your prop-firm provider, account programme and account size to discover compatible ShadowEdge configurations.</p></div>
-        </div>
-        <div class="studio__feature">
-          <span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></span>
-          <div><h3>Compare outcomes</h3><p>Compare simulated evaluation performance, funded-account survival, payout probabilities and risk metrics.</p></div>
-        </div>
-        <div class="studio__feature">
-          <span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19h14"/></svg></span>
-          <div><h3>Prepare your configuration</h3><p>Generate NinjaTrader&nbsp;8 configuration settings for approved ShadowEdge profiles.</p></div>
-        </div>
-      </div>
+      <ol class="studio__steps">
+        <li class="studio__step">
+          <div class="studio__step-top"><span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span><span class="studio__step-n">Step 01</span></div>
+          <h3>Select your account</h3>
+          <p>Choose your prop-firm provider, account programme and account size to identify compatible configurations.</p>
+        </li>
+        <li class="studio__step">
+          <div class="studio__step-top"><span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></span><span class="studio__step-n">Step 02</span></div>
+          <h3>Compare outcomes</h3>
+          <p>Evaluate simulated pass probabilities, funded-account survival, payout probabilities and risk metrics.</p>
+        </li>
+        <li class="studio__step">
+          <div class="studio__step-top"><span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19h14"/></svg></span><span class="studio__step-n">Step 03</span></div>
+          <h3>Prepare your configuration</h3>
+          <p>Generate NinjaTrader&nbsp;8 settings for approved ShadowEdge profiles.</p>
+        </li>
+      </ol>
 
       <p class="studio__note">Configuration Studio is currently in development. Simulation results, supported configurations and export functionality will become available following validation and commercial release.</p>
     </div>
