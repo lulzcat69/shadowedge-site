@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=8">
 </head>
 <body>
 
@@ -219,27 +219,34 @@
           <div class="sp__bar">
             <span class="wordmark wordmark--sm"><span>SHADOW</span><span class="wordmark__edge">EDGE</span></span>
             <span class="sp__app">Configuration Studio</span>
-            <span class="sp__tabs" aria-hidden="true"><b>Simulator</b><i>Configurations</i><i>Compare</i><i>Export</i></span>
+            <span class="sp__tabs" aria-hidden="true"><b>Simulator</b><i>Snapshot</i><i>Configurations</i><i>Compare</i><i>Generator</i><i>Method</i></span>
           </div>
           <div class="sp__filters" aria-hidden="true">
             <div class="sp__select"><small>Prop firm</small><span>Select provider</span></div>
-            <div class="sp__select"><small>Account programme</small><span>Select programme</span></div>
-            <div class="sp__select"><small>Account size</small><span>Select size</span></div>
-            <div class="sp__select"><small>Rank by</small><span>Median time to pass</span></div>
+            <div class="sp__select"><small>Account type</small><span>Select programme</span></div>
+            <div class="sp__select"><small>Performance ranking</small><span>Median time to pass (fastest first)</span></div>
+            <div class="sp__select"><small>Product</small><span>All products</span></div>
           </div>
           <div class="sp__kpis" aria-hidden="true">
-            <div class="sp__kpi"><small>Pass probability</small><i class="ph ph--up ph--lg"></i></div>
-            <div class="sp__kpi"><small>First payout probability</small><i class="ph ph--up ph--lg"></i></div>
-            <div class="sp__kpi"><small>Median time to pass</small><i class="ph ph--lg"></i></div>
-            <div class="sp__kpi"><small>Funded survival</small><i class="ph ph--up ph--lg"></i></div>
+            <div class="sp__kpi sp__kpi--up"><small>Pass probability</small><i class="ph ph--up ph--lg"></i></div>
+            <div class="sp__kpi sp__kpi--up"><small>First payout probability</small><i class="ph ph--up ph--lg"></i></div>
+            <div class="sp__kpi sp__kpi--accent"><small>Median time to pass</small><i class="ph ph--plain ph--lg"></i></div>
+            <div class="sp__kpi sp__kpi--accent"><small>Median time to first payout</small><i class="ph ph--plain ph--lg"></i></div>
+            <div class="sp__kpi sp__kpi--accent sp__kpi--more"><small>Expected payouts</small><i class="ph ph--plain ph--lg"></i></div>
+            <div class="sp__kpi sp__kpi--up sp__kpi--more"><small>Expected net value</small><i class="ph ph--up ph--lg"></i></div>
+            <div class="sp__kpi sp__kpi--down sp__kpi--more"><small>Evaluation failure</small><i class="ph ph--down ph--lg"></i></div>
+            <div class="sp__kpi sp__kpi--down sp__kpi--more"><small>Funded breach</small><i class="ph ph--down ph--lg"></i></div>
           </div>
           <div class="sp__table" aria-hidden="true">
-            <div class="sp__row sp__row--head"><span>#</span><span>Configuration</span><span class="sp__opt">Product</span><span>Pass prob.</span><span class="sp__opt">Median to pass</span><span class="sp__opt">Funded survival</span><span class="sp__opt">First payout</span></div>
-            <div class="sp__row sp__row--sel"><span>1</span><span><i class="ph ph--name" style="width:78%"></i></span><span class="sp__opt">Core</span><span><i class="ph ph--up" style="width:62%"></i></span><span class="sp__opt"><i class="ph" style="width:40%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:58%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:54%"></i></span></div>
-            <div class="sp__row"><span>2</span><span><i class="ph ph--name" style="width:64%"></i></span><span class="sp__opt">Core</span><span><i class="ph ph--up" style="width:55%"></i></span><span class="sp__opt"><i class="ph" style="width:46%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:62%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:48%"></i></span></div>
-            <div class="sp__row"><span>3</span><span><i class="ph ph--name" style="width:84%"></i></span><span class="sp__opt">X</span><span><i class="ph ph--up" style="width:58%"></i></span><span class="sp__opt"><i class="ph" style="width:52%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:50%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:60%"></i></span></div>
-            <div class="sp__row"><span>4</span><span><i class="ph ph--name" style="width:70%"></i></span><span class="sp__opt">Core</span><span><i class="ph ph--up" style="width:50%"></i></span><span class="sp__opt"><i class="ph" style="width:56%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:56%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:44%"></i></span></div>
-            <div class="sp__row"><span>5</span><span><i class="ph ph--name" style="width:60%"></i></span><span class="sp__opt">X</span><span><i class="ph ph--up" style="width:46%"></i></span><span class="sp__opt"><i class="ph" style="width:60%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:46%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:52%"></i></span></div>
+            <div class="sp__row sp__row--head"><span>#</span><span>Configuration</span><span class="sp__opt">Product</span><span>Pass prob.</span><span class="sp__opt">Median to pass</span><span class="sp__opt">Funded survival</span><span class="sp__opt sp__wide">Funded breach</span><span class="sp__opt sp__wide">First payout prob.</span><span class="sp__opt"></span></div>
+            <div class="sp__row sp__row--sel"><span>1</span><span class="sp__cfg"><i class="ph ph--name" style="width:74%"></i><i class="pill pill--g"></i><i class="ph ph--code"></i></span><span class="sp__opt sp__prod">ShadowEdge Core</span><span><i class="ph ph--up" style="width:66%"></i></span><span class="sp__opt"><i class="ph" style="width:34%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:62%"></i></span><span class="sp__opt sp__wide"><i class="ph ph--down" style="width:30%"></i></span><span class="sp__opt sp__wide"><i class="ph" style="width:60%"></i></span><span class="sp__opt sp__star sp__star--on">&#9733;</span></div>
+            <div class="sp__row"><span>2</span><span class="sp__cfg"><i class="ph ph--name" style="width:80%"></i><i class="pill pill--g"></i><i class="ph ph--code"></i></span><span class="sp__opt sp__prod">ShadowEdge Core</span><span><i class="ph ph--up" style="width:62%"></i></span><span class="sp__opt"><i class="ph" style="width:38%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:58%"></i></span><span class="sp__opt sp__wide"><i class="ph ph--down" style="width:34%"></i></span><span class="sp__opt sp__wide"><i class="ph" style="width:56%"></i></span><span class="sp__opt sp__star">&#9734;</span></div>
+            <div class="sp__row"><span>3</span><span class="sp__cfg"><i class="ph ph--name" style="width:90%"></i><i class="pill pill--g"></i><i class="ph ph--code"></i></span><span class="sp__opt sp__prod">ShadowEdge Core</span><span><i class="ph ph--up" style="width:64%"></i></span><span class="sp__opt"><i class="ph" style="width:42%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:60%"></i></span><span class="sp__opt sp__wide"><i class="ph ph--down" style="width:36%"></i></span><span class="sp__opt sp__wide"><i class="ph" style="width:54%"></i></span><span class="sp__opt sp__star">&#9734;</span></div>
+            <div class="sp__row"><span>4</span><span class="sp__cfg"><i class="ph ph--name" style="width:78%"></i><i class="pill pill--b"></i><i class="ph ph--code"></i></span><span class="sp__opt sp__prod">ShadowEdge X</span><span><i class="ph ph--up" style="width:58%"></i></span><span class="sp__opt"><i class="ph" style="width:46%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:64%"></i></span><span class="sp__opt sp__wide"><i class="ph ph--down" style="width:28%"></i></span><span class="sp__opt sp__wide"><i class="ph" style="width:58%"></i></span><span class="sp__opt sp__star">&#9734;</span></div>
+            <div class="sp__row"><span>5</span><span class="sp__cfg"><i class="ph ph--name" style="width:82%"></i><i class="pill pill--g"></i><i class="ph ph--code"></i></span><span class="sp__opt sp__prod">ShadowEdge Core</span><span><i class="ph ph--up" style="width:54%"></i></span><span class="sp__opt"><i class="ph" style="width:50%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:48%"></i></span><span class="sp__opt sp__wide"><i class="ph ph--down" style="width:46%"></i></span><span class="sp__opt sp__wide"><i class="ph" style="width:44%"></i></span><span class="sp__opt sp__star">&#9734;</span></div>
+            <div class="sp__row"><span>6</span><span class="sp__cfg"><i class="ph ph--name" style="width:88%"></i><i class="pill pill--b"></i><i class="ph ph--code"></i></span><span class="sp__opt sp__prod">ShadowEdge X</span><span><i class="ph ph--up" style="width:60%"></i></span><span class="sp__opt"><i class="ph" style="width:54%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:62%"></i></span><span class="sp__opt sp__wide"><i class="ph ph--down" style="width:32%"></i></span><span class="sp__opt sp__wide"><i class="ph" style="width:52%"></i></span><span class="sp__opt sp__star">&#9734;</span></div>
+            <div class="sp__row"><span>7</span><span class="sp__cfg"><i class="ph ph--name" style="width:72%"></i><i class="pill pill--g"></i><i class="ph ph--code"></i></span><span class="sp__opt sp__prod">ShadowEdge Core</span><span><i class="ph ph--up" style="width:56%"></i></span><span class="sp__opt"><i class="ph" style="width:58%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:66%"></i></span><span class="sp__opt sp__wide"><i class="ph ph--down" style="width:26%"></i></span><span class="sp__opt sp__wide"><i class="ph" style="width:48%"></i></span><span class="sp__opt sp__star">&#9734;</span></div>
+            <div class="sp__foot"><span><b>&#10003;</b> Ranking complete &middot; all sizes &middot; by median time to pass</span><span class="sp__opt">Methodology &amp; assumptions &#9662;</span></div>
           </div>
         </div>
         <figcaption class="product__caption">Configuration Studio preview</figcaption>
