@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
@@ -205,8 +205,68 @@
     </div>
   </section>
 
+  <!-- CONFIGURATION STUDIO (coming soon) -->
+  <section class="section" id="studio">
+    <div class="wrap">
+      <div class="section__head section__head--center">
+        <span class="tag tag--soon">Coming soon &mdash; In development</span>
+        <h2 class="display display--lg studio__title">Introducing ShadowEdge Configuration Studio</h2>
+        <p class="studio__tagline">Your account. Your configuration. Your trading system.</p>
+        <p class="studio__lead">Explore ShadowEdge configurations against supported prop-firm providers and account types. Compare simulated trading outcomes, understand the trade-offs and prepare compatible NinjaTrader&nbsp;8 configurations.</p>
+      </div>
+
+      <figure class="studio-preview">
+        <div class="sp" role="img" aria-label="Preview of the ShadowEdge Configuration Studio interface, with results left blank">
+          <div class="sp__bar">
+            <span class="wordmark wordmark--sm"><span>SHADOW</span><span class="wordmark__edge">EDGE</span></span>
+            <span class="sp__app">Configuration Studio</span>
+            <span class="sp__tabs" aria-hidden="true"><b>Simulator</b><i>Configurations</i><i>Compare</i><i>Export</i></span>
+          </div>
+          <div class="sp__filters" aria-hidden="true">
+            <div class="sp__select"><small>Prop firm</small><span>Select provider</span></div>
+            <div class="sp__select"><small>Account programme</small><span>Select programme</span></div>
+            <div class="sp__select"><small>Account size</small><span>Select size</span></div>
+            <div class="sp__select"><small>Rank by</small><span>Median time to pass</span></div>
+          </div>
+          <div class="sp__kpis" aria-hidden="true">
+            <div class="sp__kpi"><small>Pass probability</small><i class="ph ph--up ph--lg"></i></div>
+            <div class="sp__kpi"><small>First payout probability</small><i class="ph ph--up ph--lg"></i></div>
+            <div class="sp__kpi"><small>Median time to pass</small><i class="ph ph--lg"></i></div>
+            <div class="sp__kpi"><small>Funded survival</small><i class="ph ph--up ph--lg"></i></div>
+          </div>
+          <div class="sp__table" aria-hidden="true">
+            <div class="sp__row sp__row--head"><span>#</span><span>Configuration</span><span class="sp__opt">Product</span><span>Pass prob.</span><span class="sp__opt">Median to pass</span><span class="sp__opt">Funded survival</span><span class="sp__opt">First payout</span></div>
+            <div class="sp__row sp__row--sel"><span>1</span><span><i class="ph ph--name" style="width:78%"></i></span><span class="sp__opt">Core</span><span><i class="ph ph--up" style="width:62%"></i></span><span class="sp__opt"><i class="ph" style="width:40%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:58%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:54%"></i></span></div>
+            <div class="sp__row"><span>2</span><span><i class="ph ph--name" style="width:64%"></i></span><span class="sp__opt">Core</span><span><i class="ph ph--up" style="width:55%"></i></span><span class="sp__opt"><i class="ph" style="width:46%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:62%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:48%"></i></span></div>
+            <div class="sp__row"><span>3</span><span><i class="ph ph--name" style="width:84%"></i></span><span class="sp__opt">X</span><span><i class="ph ph--up" style="width:58%"></i></span><span class="sp__opt"><i class="ph" style="width:52%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:50%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:60%"></i></span></div>
+            <div class="sp__row"><span>4</span><span><i class="ph ph--name" style="width:70%"></i></span><span class="sp__opt">Core</span><span><i class="ph ph--up" style="width:50%"></i></span><span class="sp__opt"><i class="ph" style="width:56%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:56%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:44%"></i></span></div>
+            <div class="sp__row"><span>5</span><span><i class="ph ph--name" style="width:60%"></i></span><span class="sp__opt">X</span><span><i class="ph ph--up" style="width:46%"></i></span><span class="sp__opt"><i class="ph" style="width:60%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:46%"></i></span><span class="sp__opt"><i class="ph ph--up" style="width:52%"></i></span></div>
+          </div>
+        </div>
+        <figcaption class="product__caption">Configuration Studio preview</figcaption>
+      </figure>
+
+      <div class="studio__features">
+        <div class="studio__feature">
+          <span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></svg></span>
+          <div><h3>Explore configurations</h3><p>Select your prop-firm provider, account programme and account size to discover compatible ShadowEdge configurations.</p></div>
+        </div>
+        <div class="studio__feature">
+          <span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 20V10M12 20V4M19 20v-7"/></svg></span>
+          <div><h3>Compare outcomes</h3><p>Compare simulated evaluation performance, funded-account survival, payout probabilities and risk metrics.</p></div>
+        </div>
+        <div class="studio__feature">
+          <span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19h14"/></svg></span>
+          <div><h3>Prepare your configuration</h3><p>Generate NinjaTrader&nbsp;8 configuration settings for approved ShadowEdge profiles.</p></div>
+        </div>
+      </div>
+
+      <p class="studio__note">Configuration Studio is currently in development. Simulation results, supported configurations and export functionality will become available following validation and commercial release.</p>
+    </div>
+  </section>
+
   <!-- 4. HOW IT WORKS -->
-  <section class="section" id="how">
+  <section class="section section--tint" id="how">
     <div class="wrap">
       <div class="section__head">
         <p class="eyebrow">How it works</p>
@@ -233,7 +293,7 @@
   </section>
 
   <!-- 5. BUILT FOR CONTROL -->
-  <section class="section section--tint" id="control">
+  <section class="section" id="control">
     <div class="wrap control">
       <div>
         <p class="eyebrow">Built for control</p>
@@ -252,7 +312,7 @@
   </section>
 
   <!-- 6. FAQ + FINAL CALL TO ACTION -->
-  <section class="section" id="faq">
+  <section class="section section--tint" id="faq">
     <div class="wrap wrap--narrow">
       <div class="section__head section__head--center">
         <p class="eyebrow">FAQ</p>
