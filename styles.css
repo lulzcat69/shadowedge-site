@@ -274,7 +274,6 @@ svg { display: block; }
 .cta__glow { position: absolute; inset: 0; pointer-events: none; background: radial-gradient(800px 380px at 50% 55%, rgba(8, 148, 210, .3), transparent 70%); }
 .cta__inner { position: relative; max-width: 940px; }
 .cta__lead { max-width: 620px; margin: 28px auto 40px; font-size: 19px; }
-.cta__status { display: inline-flex; align-items: center; gap: 10px; margin-top: 30px; font-size: 14.5px; color: var(--faint); }
 
 /* footer */
 .footer { padding: 56px 0 44px; background: #03070d; border-top: 1px solid rgba(20, 48, 82, .4); }
@@ -342,8 +341,6 @@ svg { display: block; }
   .system .btn { width: 100%; }
   .points li { font-size: 17px; gap: 16px; padding: 20px 0; }
   .faq summary { font-size: 17px; padding: 22px 40px 22px 0; }
-  .cta__status { display: flex; text-align: left; align-items: flex-start; }
-  .cta__status .dot { margin-top: 7px; }
   .tag--soon { font-size: 11px; padding: 8px 12px; }
   .studio__lead { font-size: 16.5px; }
   .sp { border-radius: 14px; }
