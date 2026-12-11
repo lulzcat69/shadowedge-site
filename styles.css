@@ -88,7 +88,7 @@ svg { display: block; }
     radial-gradient(1000px 520px at 50% 78%, rgba(8, 148, 210, .22), transparent 70%);
 }
 .hero__inner { position: relative; }
-.hero__lead { max-width: 640px; margin: 28px auto 40px; font-size: 19px; color: var(--muted); }
+.hero__lead { max-width: 720px; margin: 28px auto 40px; font-size: 19px; line-height: 1.6; color: var(--muted); }
 
 .product { margin: 80px auto 0; max-width: 1080px; }
 .product__window {
