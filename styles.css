@@ -179,7 +179,6 @@ svg { display: block; }
 .systems__research { margin-top: 28px; font-size: 14px; color: var(--faint); text-align: center; }
 
 /* configuration studio (coming soon) */
-.tag--soon { margin-bottom: 26px; padding: 9px 16px; font-size: 12px; color: var(--amber); border-color: rgba(244, 173, 19, .55); background: rgba(244, 173, 19, .1); box-shadow: 0 0 24px -8px rgba(244, 173, 19, .5); }
 .studio__title { max-width: 900px; margin: 0 auto; }
 .studio__lead { max-width: 680px; margin: 26px auto 0; font-size: 18px; }
 
@@ -233,7 +232,6 @@ svg { display: block; }
 .studio__step-n { font: 700 12px/1 var(--face); letter-spacing: .14em; text-transform: uppercase; color: var(--accent); white-space: nowrap; }
 .studio__step h3 { font-size: 19px; margin-bottom: 8px; }
 .studio__step p { font-size: 15.5px; max-width: 320px; }
-.studio__note { max-width: 760px; margin: 40px auto 0; text-align: center; font-size: 14px; color: var(--faint); }
 
 /* how it works */
 .steps { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; position: relative; }
@@ -331,7 +329,6 @@ svg { display: block; }
   .specs dd { text-align: left; }
   .system .btn { width: 100%; }
   .faq summary { font-size: 17px; padding: 22px 40px 22px 0; }
-  .tag--soon { font-size: 11px; padding: 8px 12px; }
   .studio__lead { font-size: 16.5px; }
   #studio .section__head { margin-bottom: 36px; }
   .sp { border-radius: 14px; }
@@ -347,7 +344,6 @@ svg { display: block; }
   .ph--code { display: none; }
   .sp__kpi--more { display: none; }
   .sp__foot { padding: 12px; }
-  .studio__note { text-align: left; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
