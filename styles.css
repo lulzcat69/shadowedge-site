@@ -176,7 +176,6 @@ svg { display: block; }
 .specs dt { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); padding-top: 2px; }
 .specs dd { font-size: 15.5px; color: var(--ink); text-align: right; }
 .system .btn { margin-top: auto; }
-.systems__research { margin-top: 28px; font-size: 14px; color: var(--faint); text-align: center; }
 
 /* configuration studio (coming soon) */
 .studio__title { max-width: 900px; margin: 0 auto; }
