@@ -171,11 +171,10 @@ svg { display: block; }
 .system--x .system__name { font-size: clamp(36px, 3.6vw, 48px); background: linear-gradient(180deg, #d8e2ee, #7f93ac); -webkit-background-clip: text; background-clip: text; }
 .system__desc { font-size: 17.5px; color: var(--muted); max-width: 560px; }
 .system__note { margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(20, 48, 82, .6); font-size: 15px; color: var(--faint); }
-.specs { width: 100%; margin: 32px 0 36px; border-top: 1px solid rgba(40, 92, 150, .45); }
+.specs { width: 100%; margin: 32px 0 0; border-top: 1px solid rgba(40, 92, 150, .45); }
 .specs div { display: flex; justify-content: space-between; gap: 20px; padding: 14px 0; border-bottom: 1px solid rgba(40, 92, 150, .3); }
 .specs dt { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); padding-top: 2px; }
 .specs dd { font-size: 15.5px; color: var(--ink); text-align: right; }
-.system .btn { margin-top: auto; }
 
 /* configuration studio (coming soon) */
 .studio__title { max-width: 900px; margin: 0 auto; }
@@ -326,7 +325,6 @@ svg { display: block; }
   .system { padding: 34px 24px; border-radius: 20px; }
   .specs div { flex-direction: column; gap: 4px; }
   .specs dd { text-align: left; }
-  .system .btn { width: 100%; }
   .faq summary { font-size: 17px; padding: 22px 40px 22px 0; }
   .studio__lead { font-size: 16.5px; }
   #studio .section__head { margin-bottom: 36px; }
