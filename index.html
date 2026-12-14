@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=29">
+  <link rel="stylesheet" href="styles.css?v=30">
 </head>
 <body>
 
@@ -219,7 +219,10 @@
       </div>
 
       <figure class="studio-preview">
-        <img class="sp sp--shot" src="assets/configuration-studio.png" width="2880" height="1762" alt="ShadowEdge Configuration Studio: configurations ranked by median time to pass, with their performance results" loading="lazy" decoding="async">
+        <picture>
+          <source media="(max-width: 640px)" srcset="assets/configuration-studio-mobile.png" width="1170" height="1965">
+          <img class="sp sp--shot" src="assets/configuration-studio.png" width="2880" height="1762" alt="ShadowEdge Configuration Studio, showing configurations with their performance results" loading="lazy" decoding="async">
+        </picture>
         <figcaption class="product__caption">Configuration Studio preview</figcaption>
       </figure>
 
@@ -237,7 +240,7 @@
         <li class="studio__step">
           <div class="studio__step-top"><span class="icon icon--sm" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5L12 15l4.5-4.5"/><path d="M5 19h14"/></svg></span><span class="studio__step-n">Step 03</span></div>
           <h3>Prepare your configuration</h3>
-          <p>Generate NinjaTrader&nbsp;8 settings for approved ShadowEdge profiles.</p>
+          <p>Generate NinjaTrader&nbsp;8 settings for eligible ShadowEdge configurations.</p>
         </li>
       </ol>
     </div>

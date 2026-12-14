@@ -186,6 +186,7 @@ svg { display: block; }
 .studio-preview { max-width: 1080px; margin: 0 auto; text-align: center; }
 .studio-preview .sp { text-align: left; }
 .sp--shot { display: block; width: 100%; height: auto; }
+.studio-preview picture { display: block; }
 .sp {
   border-radius: 18px; overflow: hidden; font-family: var(--face); color: var(--ink);
   background: linear-gradient(180deg, #111d2e, #0b1524); border: 1px solid rgba(40, 70, 110, .7);
