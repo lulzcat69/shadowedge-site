@@ -187,6 +187,7 @@ svg { display: block; }
 .studio-preview { max-width: 1080px; margin: 0 auto; text-align: center; }
 .studio-preview .sp { text-align: left; }
 .sp--shot { display: block; width: 100%; height: auto; }
+.studio-showcase { display: none; }
 .studio-preview picture { display: block; }
 .sp {
   border-radius: 18px; overflow: hidden; font-family: var(--face); color: var(--ink);
@@ -336,6 +337,12 @@ svg { display: block; }
   .studio__lead { font-size: 16.5px; }
   #studio .section__head { margin-bottom: 36px; }
   .sp { border-radius: 14px; }
+  .studio-preview { display: none; }
+  .studio-showcase { display: grid; gap: 48px; }
+  .showcase__item { margin: 0; }
+  .showcase__item figcaption { margin-bottom: 18px; text-align: center; }
+  .showcase__item h3 { font-size: 19px; margin-bottom: 8px; }
+  .showcase__item p { font-size: 15.5px; max-width: 340px; margin: 0 auto; }
   .sp__bar { padding: 14px 16px; }
   .sp__tabs, .sp__app { display: none; }
   .sp__filters, .sp__kpis { grid-template-columns: 1fr 1fr; gap: 10px; padding-left: 14px; padding-right: 14px; }
