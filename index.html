@@ -219,9 +219,10 @@
       </div>
 
       <figure class="studio-preview">
+        <!-- Screenshot cache busting: update the ?v= identifier on BOTH images below whenever either screenshot is replaced. -->
         <picture>
-          <source media="(max-width: 640px)" srcset="assets/configuration-studio-mobile.png" width="1080" height="2118">
-          <img class="sp sp--shot" src="assets/configuration-studio.png" width="2880" height="1818" alt="ShadowEdge Configuration Studio, showing configurations with their performance results" loading="lazy" decoding="async">
+          <source media="(max-width: 640px)" srcset="assets/configuration-studio-mobile.png?v=20261214-1" width="1080" height="2118">
+          <img class="sp sp--shot" src="assets/configuration-studio.png?v=20261214-1" width="2880" height="1818" alt="ShadowEdge Configuration Studio, showing configurations with their performance results" loading="lazy" decoding="async">
         </picture>
       </figure>
 
